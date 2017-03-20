@@ -2,5 +2,5 @@
 
 ## Solomon Inn
 Nicholson, Georgia
-SolomonCoffin
+Connections: Solomon Coffin, Solomon Inn Ledger, 
 
